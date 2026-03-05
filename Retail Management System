@@ -1,0 +1,37 @@
+Functional Requirements 
+
+What the employees and customers can actually do with the software. 
+
+Smart Product Catalog: The system must let staff group clothes by their design, then pick specific colors and sizes (e.g., "The Luna Dress" in "Emerald Green," size "Medium") rather than listing them as completely different items. 
+
+Easy Checkout (POS): Cashiers should be able to scan an item, apply a discount code, and take payment via card, cash, or phone app in one smooth process. 
+
+Shared Inventory: If a customer in the New York store wants a jacket that’s sold out, the staff should be able to look at the screen and see exactly how many are left in the Los Angeles store or the main warehouse. 
+
+"Click and Collect": Customers should be able to buy a pair of jeans on their phone and pick them up at their local boutique an hour later. 
+
+Simple Returns: If a customer buys a shirt online but it doesn't fit, they should be able to walk into any physical store and return it for an instant refund or store credit. 
+
+Style Reports: Managers need a "Top 10" list every Monday morning showing which outfits are trending and which ones aren't selling so they can put them on sale. 
+
+Digital Receipts: Instead of just paper, the system should offer to email the receipt to the customer, which also helps the brand keep in touch for future sales. 
+
+Shape 
+
+2. Non-Functional Requirements 
+
+How the system feels and behaves while you are using it. 
+
+Lightning Speed: When a cashier scans a barcode, the item should appear on the screen instantly. No one likes a spinning "loading" circle when there’s a long line of shoppers. 
+
+Always On: The system shouldn't "crash" during a big Black Friday sale. Even if the store's Wi-Fi goes down, the checkout should still work so the store doesn't have to close. 
+
+User-Friendly: A new seasonal hire should be able to learn how to sell a t-shirt and print a receipt with less than 30 minutes of practice. The screens should look like modern apps, not old green-text computers. 
+
+Safe and Private: Customer phone numbers and credit card details must be locked away so hackers can't get to them. Only the right people (like managers) should be able to see sensitive sales data. 
+
+Grow-Ready: As VIT Fashion Chain opens more stores in different cities, the software should be able to handle the extra data without slowing down or needing to be rebuilt. 
+
+Accurate: When the system says there are "2 Blue Sweaters" left, there should actually be 2 sweaters on the shelf. The numbers must stay perfectly synced. 
+
+ 
